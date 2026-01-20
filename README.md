@@ -2,6 +2,14 @@
 
 Telegram бот с интеграцией Google Gemini API, специализирующийся на помощи разработчикам с вопросами и проблемами, связанными с Cursor IDE.
 
+![/Start](images/start.png)
+
+![Code_generate](images/code_generate.png)
+
+![Resume](images/resume.png)
+
+![Image_analitic](images/image_analys.png)
+
 ## Установка и запуск
 
 ### 1. Создание виртуального окружения (если еще не создано)
